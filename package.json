@@ -4,12 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "node init && tsx watch src/server.ts",
-    "start": "node init && tsx src/server.ts",
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "import:acra": "tsx scripts/import-acra.ts",
     "seed": "tsx src/seeders/v2/index.ts",
-    "build": "node init && tsc"
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
